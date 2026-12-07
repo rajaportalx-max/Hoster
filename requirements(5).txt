@@ -1,0 +1,8 @@
+aiohttp>=3.9
+telethon>=1.36
+requests
+qrcode[pil]
+gTTS
+yt-dlp
+Pillow
+speedtest-cli
