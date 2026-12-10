@@ -27,7 +27,7 @@ from aiohttp import ClientSession, ClientTimeout, FormData, web
 #  1. CORE CONFIGURATION & ENVIRONMENT SETUP
 # ==============================================================================
 BOT_TOKEN: str = os.environ.get(
-    "BOT_TOKEN", "9284290549:AAEYqul5fURbICC5zRlArxqZ5FVNbn7uwI8"
+    "BOT_TOKEN", ""
 )
 OWNER_ID: int = int(os.environ.get("OWNER_ID", "8838838354"))
 PORT: int = int(os.environ.get("PORT", "10000"))
